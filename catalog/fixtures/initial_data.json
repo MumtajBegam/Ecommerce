@@ -1,0 +1,17 @@
+[
+  {
+    "model": "catalog.category",
+    "pk": 1,
+    "fields": { "name": "Books" }
+  },
+  {
+    "model": "catalog.product",
+    "fields": {
+      "name": "Django for Beginners",
+      "description": "A practical guide to Django development",
+      "price": 49.99,
+      "category": 1,
+      "image_url": "https://example.com/book.jpg"
+    }
+  }
+]
